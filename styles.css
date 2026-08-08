@@ -1,4 +1,4 @@
-
+/* Debugging by Mariah Nelson */
 @import url('https://fonts.googleapis.com/css2?family=Actor&family=Candal&display=swap');
 
 /* http://meyerweb.com/eric/tools/css/reset/ 
@@ -105,18 +105,19 @@ h1, h2, h3, h4, h5, h6{
 h1{
   color: var(--white);
   font-size: 1.5rem;
-  padding: 0.75rem 0;
+  padding: 40px 0 0.75rem 0;
 }
 
 h2{
   font-size: 1.25rem;
   padding: 0.6rem 0;
   white-space: nowrap;
-  margin: 0.5rem 1rem;
+  margin: 0.25rem 1rem;
 }
 
 h3{
   font-size: 1.1rem;
+  display: none;
 }
 
 .hidden{
@@ -143,20 +144,24 @@ nav a{
   color: var(--white);
   display: block;
   text-align: center;
-  padding:  1.5rem 1rem;
+  padding:  0.75rem 1rem;
+  font-size: 20px;
 }
 
 .active{
-  text-decoration: underline var(--light-green);
+  text-decoration: underline var(--white);
   text-decoration-thickness: 3px;
 }
 
 p{
   margin: 0 auto;
+  font-size: 19px;
 }
 
 #homeMain p{
-  padding: 1rem;
+  padding: 0 16px 15px 16px;
+  font-size: 17px;
+  font-weight: 500;
 }
 
 #aboutPlants{
@@ -165,6 +170,7 @@ p{
 
 #contactUs{
   background-color: var(--med-green);
+  margin-bottom: 28px;
 }
 
 #aboutPlants p, #aboutPlants h3, #contactUs p, #contactUs h3{
@@ -174,74 +180,84 @@ p{
 
 footer section{
   max-width: 275px;
-  margin: 1rem auto 0 auto;
+  margin: 0 auto 25px 25px;
 }
 
 footer h2:first-of-type{
   padding-top: 1em;
 }
-
+footer h2:last-of-type{
+  text-align: left;
+  margin: 0;
+  padding: 20px 0 5px 0;
+}
 footer h2, footer a, footer span{
   color: var(--white);
   display: block;
 }
 
-footer a{
-  padding: 1rem 0;
-}
-
 address a:first-of-type{
-  margin-top: 1rem;
+  margin-top: 0.2rem;
 }
 
 footer address{
   font-family: var(--body-font);
   color: var(--white);
-  margin-top: 1rem;
+  margin-top: 0;
+}
+footer a{
+  text-decoration: none;
 }
 
 #socialMedia{
-  max-width: 340px;
+  max-width: 260px;
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
   margin: 1rem auto 0 auto;
-  padding-bottom: 1rem;
 }
-
+#socialMedia a{
+  padding-top: 10px;
+}
 #socialMedia h2{
   grid-column: 1/-1;
   margin: 1rem 0 0 0;
 }
 
 #socialMedia img{
-  width: 50px;
+  width: 45px;
   margin: 0 auto;
   padding: 0.25rem;
 }
 
 /* ------------------------MOBILE STYLES--------------------- */
+header{
+  padding-bottom: 20px;
+}
 
 header img{
-  width: 90px;
+  width: 50px;
   margin: 0 auto;
+  transform: scaleX(-1);
 }
 
 #hero{
   width: 100%;
   max-width: 1200px;
-  margin: 1rem auto;
+  margin-top: 22px;
 }
-
+#homeMain{
+  margin-bottom: 5px;
+}
 #homeMain span{
   display: block;
 }
 
 #aboutPlants{
-  margin-bottom: 1rem;
+  margin-bottom: 28px;
 }
 
 #aboutPlants img, #contactUs img{
-  width: 60%;
+  width: 40%;
   max-width: 300px;
   margin: 0 auto;
 }
@@ -253,6 +269,14 @@ header img{
 
 .desktop{
   display: none;
+}
+
+footer p{
+  text-align: center;
+  color: var(--white);
+  padding: 5px 60px 20px 60px;
+  font-family: var(--body-font);
+  font-size: 18px;
 }
 
 /* -----------------------HOVER STYLES--------------------- */
